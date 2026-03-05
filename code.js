@@ -1,5 +1,3 @@
-alert("ciao")
-
 let luoghiFirenze = [
   {
     nome: "Duomo di Firenze",
@@ -27,6 +25,30 @@ let luoghiFirenze = [
     longitudine: 11.2486
   }
 ];
+
+let container = document.getElementById("container");
+
+for(let i=0; i<luoghiFirenze.length; i++){
+
+    let divParte = document.createElement("div");
+    divParte.classList.add("card");
+
+    let h1 = document.createElement("h1");
+    h1.innerText = luoghiFirenze[i].nome;
+
+    let p2 = document.createElement("p");
+    p2.innerText = luoghiFirenze[i].latitudine;
+
+    let p3 = document.createElement("p");
+    p3.innerText = luoghiFirenze[i].longitudine;
+
+    divParte.appendChild(h1);
+    divParte.appendChild(p2);
+    divParte.appendChild(p3);
+
+    container.appendChild(divParte);
+    
+}
 
 
 
