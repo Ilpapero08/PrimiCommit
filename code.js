@@ -47,8 +47,8 @@ for(let i=0; i<luoghiFirenze.length; i++){
     divParte.appendChild(p3);
 
     container.appendChild(divParte);
-    
 }
+
 
 
 
